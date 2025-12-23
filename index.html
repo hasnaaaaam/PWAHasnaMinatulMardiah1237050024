@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWA - Aplikasi Web Progresif</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="images/icons/icon-192x192.svg">
+    <meta name="theme-color" content="#6200ea">
+    <meta name="description" content="Aplikasi Web Progresif dengan fitur offline, installable, dan notifikasi push.">
+</head>
+<body>
+    <header>
+        <h1>🚀 PWA - Aplikasi Web Progresif</h1>
+        <nav>
+            <a href="index.html" class="nav-active">Beranda</a>
+            <a href="about.html">Tentang</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Selamat Datang! 👋</h2>
+            <p>Ini adalah Progressive Web App (PWA) yang dapat diakses secara offline.</p>
+            <p>Aplikasi ini dapat diinstal di perangkat Anda untuk akses yang lebih cepat.</p>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <span class="icon">📱</span>
+                    <p>Installable</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">📴</span>
+                    <p>Works Offline</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">🔔</span>
+                    <p>Notifications</p>
+                </div>
+            </div>
+
+            <button id="notify-btn" class="primary-btn">Aktifkan Notifikasi</button>
+            <button id="install-btn" class="secondary-btn" style="display:none;">Instal Aplikasi</button>
+            <p id="status-message" class="status"></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 PWA Praktikum | Semester 5</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

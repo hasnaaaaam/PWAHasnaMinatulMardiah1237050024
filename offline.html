@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - PWA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="images/icons/icon-192x192.svg">
+    <meta name="theme-color" content="#6200ea">
+</head>
+
+<body>
+    <header>
+        <h1>📴 Anda Sedang Offline</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Tidak Ada Koneksi Internet</h2>
+            <p>Koneksi internet Anda terputus.</p>
+            <p>Tetapi jangan khawatir! Anda masih dapat mengakses halaman yang pernah dikunjungi sebelumnya.</p>
+            <p class="offline-tip">💡 Tip: Halaman akan secara otomatis dimuat ulang saat koneksi kembali.</p>
+            <button onclick="window.location.reload()" class="primary-btn">Coba Lagi</button>
+            <button onclick="window.history.back()" class="secondary-btn">Kembali</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 PWA Praktikum | Semester 5</p>
+    </footer>
+
+    <script>
+        // Auto-reload ketika kembali online
+        window.addEventListener('online', () => {
+            console.log('✅ Kembali online, merefresh halaman...');
+            window.location.reload();
+        });
+    </script>
+</body>
+
+</html>
